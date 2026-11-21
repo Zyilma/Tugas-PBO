@@ -8,6 +8,7 @@ Hello and welcome! This repository hosts my Java assignments focused on masterin
 
 * **`Array and ArrayList/`** – Banking system simulation focusing on basic OOP concepts and encapsulation.
 * **`Inheritance and Polymorphism/`** – Geometry calculator demonstrating inheritance, abstraction, and polymorphism.
+* **`GUI`** - Reading catalog app built with Java Swing, demonstrating GUI layouts, event handling, and object-based data management.
 
 
 ---
