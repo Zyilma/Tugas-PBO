@@ -1,7 +1,7 @@
 # MyShelf
 
 A simple desktop app built with **Java Swing** for keeping track of your favorite things to read and watch, such as books, comics, and movies. Every item has a status, a rating, and a progress value, so it is easy to see what you are reading, what you have finished, and what is still on your wishlist.
-<img width="1332" height="951" alt="image" src="https://github.com/user-attachments/assets/d32602ab-0c73-4404-bbb4-cb2a2f73ece0" />
+<img width="1300" height="950" alt="image" src="https://github.com/user-attachments/assets/d32602ab-0c73-4404-bbb4-cb2a2f73ece0" />
 
 ## Features
 
