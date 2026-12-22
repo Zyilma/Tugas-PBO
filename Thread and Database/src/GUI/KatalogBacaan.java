@@ -14,10 +14,9 @@ import src.Model.Bacaan;
 
 public class KatalogBacaan extends JFrame {
 
-    // Tema Soft Indigo & Periwinkle
-    private static final Color WARNA_UTAMA  = new Color(99, 102, 241);   // #6366F1
-    private static final Color WARNA_AKSI   = new Color(79, 70, 229);    // #4F46E5
-    private static final Color WARNA_LATAR  = new Color(248, 250, 252);  // #F8FAFC
+    private static final Color WARNA_UTAMA  = new Color(99, 102, 241);
+    private static final Color WARNA_AKSI   = new Color(79, 70, 229);  
+    private static final Color WARNA_LATAR  = new Color(248, 250, 252); 
     private static final Color WARNA_GARIS  = new Color(226, 232, 240);
     private static final Color WARNA_TEKS   = new Color(30, 41, 59);
     private static final Color WARNA_PUDAR  = new Color(100, 116, 139);
@@ -39,7 +38,7 @@ public class KatalogBacaan extends JFrame {
 
     public KatalogBacaan() {
         setTitle("MyShelf");
-        // ukuran disesuaikan agar tidak melebihi layar
+        
         Rectangle layar = GraphicsEnvironment.getLocalGraphicsEnvironment().getMaximumWindowBounds();
         setSize(Math.min(1150, layar.width), Math.min(820, layar.height));
         setMinimumSize(new Dimension(Math.min(900, layar.width), Math.min(660, layar.height)));
@@ -233,7 +232,6 @@ public class KatalogBacaan extends JFrame {
         return tombol;
     }
 
-    //method untuk mengatur tampilan
     private void susunTampilan() {
         JPanel akar = new JPanel(new BorderLayout());
         akar.setBackground(WARNA_LATAR);
@@ -338,7 +336,6 @@ public class KatalogBacaan extends JFrame {
         return panel;
     }
 
-    // Method untuk frame kartu
     private PanelBulat buatKartu(Bacaan b) {
         PanelBulat kartu = new PanelBulat(new BorderLayout(20, 0));
         kartu.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
@@ -378,7 +375,6 @@ public class KatalogBacaan extends JFrame {
         return kartu;
     }
 
-    // Method untuk menampilkan kartu yang dipilih
     private void tampilkanKartu() {
         panelKartu.removeAll();
         kartuTerpilih = null;
@@ -417,7 +413,6 @@ public class KatalogBacaan extends JFrame {
         return Math.round(((Number) spnRating.getValue()).doubleValue() * 10) / 10.0;
     }
 
-    // menambah bacaan dari form di sebelah kiri
     private void tambahBacaan() {
         String judul = txtJudul.getText().trim();
         if (judul.isEmpty()) {
@@ -445,7 +440,7 @@ public class KatalogBacaan extends JFrame {
                 "Berhasil", JOptionPane.INFORMATION_MESSAGE);
     }
 
-    // memperbarui kartu terpilih memakai isian form
+
     private void editStatus() {
         if (bacaanTerpilih == null) {
             peringatan("Pilih salah satu kartu dengan mengkliknya!");
@@ -550,7 +545,6 @@ public class KatalogBacaan extends JFrame {
         }
     }
 
-    // ===== Komponen tampilan =====
     private static class PanelBulat extends JPanel {
         private boolean terpilih;
 
@@ -580,7 +574,6 @@ public class KatalogBacaan extends JFrame {
         }
     }
 
-    // daftar kartu satu kolom yang lebarnya mengikuti area scroll
     private static class PanelDaftarKartu extends JPanel implements Scrollable {
         PanelDaftarKartu() {
             setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
