@@ -1,6 +1,3 @@
--- Database untuk Personal Hobby & Reading Catalog
--- Opsional: program Java sudah membuat ini otomatis. Pakai file ini kalau mau impor manual lewat phpMyAdmin.
-
 CREATE DATABASE IF NOT EXISTS katalog_bacaan;
 USE katalog_bacaan;
 
