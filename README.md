@@ -8,7 +8,8 @@ Hello and welcome! This repository hosts my Java assignments focused on masterin
 
 * **`Array and ArrayList/`** – Banking system simulation focusing on basic OOP concepts and encapsulation.
 * **`Inheritance and Polymorphism/`** – Geometry calculator demonstrating inheritance, abstraction, and polymorphism.
-* **`GUI`** - Reading catalog app built with Java Swing, demonstrating GUI layouts, event handling, and object-based data management.
+* **`GUI/`** – Reading catalog app built with Java Swing, demonstrating GUI layouts, event handling, and object-based data management.
+* **`Thread & Database/`** – The reading catalog connected to MySQL through JDBC and the DAO pattern, with database work running on background threads.
 
 
 ---
@@ -34,6 +35,23 @@ This module highlights class hierarchies and method dynamic dispatching through 
 
 ---
 
+### 3. 🖥️ Reading Catalog GUI (`GUI`)
+A Java Swing app ("MyShelf") for tracking books, comics, and films with their status, rating, and progress.
+
+* **`KatalogBacaan.java`**: The main window. Includes an input form, a card list with progress bars, title search, status filters, and a Soft Indigo & Periwinkle theme.
+
+---
+
+### 4. 🧵 Thread & Database (`Thread & Database`)
+This module keeps the interface responsive while reading and writing data in MySQL.
+
+* **`Bacaan.java`**: Model class holding one reading item (id, title, category, status, rating, progress).
+* **`DBUtil.java`**: Handles the database connection and setup.
+* **`BacaanDAO.java`**: Contains the SQL operations (create, read, update, delete) using `PreparedStatement`.
+* **`KatalogBacaanThread.java`**: Swing GUI that runs each database operation on a background `Thread`, disables buttons while busy, shows a status message, and updates the screen through `SwingUtilities.invokeLater`.
+
+---
+
 ## 🚀 How to Use & Execute
 
 Follow these instructions to clone, compile, and run the programs on your local machine.
@@ -41,6 +59,7 @@ Follow these instructions to clone, compile, and run the programs on your local 
 ### Prerequisites
 * **Java Development Kit (JDK 11 or newer)** installed on your machine.
 * Terminal, Command Prompt, or VS Code integrated terminal.
+* **MySQL / MariaDB** (for example through XAMPP) and **MySQL Connector/J**, for the database module.
 
 ### Steps to Run
 
@@ -62,6 +81,14 @@ Follow these instructions to clone, compile, and run the programs on your local 
    cd "../Inheritance and Polymorphism"
    javac *.java
    java Main
+   ```
+
+4. **Running Module 4 (Thread & Database)**
+
+   Start MySQL, then adjust the database name, user, and password in `DBUtil.java`. From the folder that contains `src/` and `lib/` (Windows):
+   ```bash
+   javac -d out -sourcepath . src/GUI/KatalogBacaanThread.java
+   java -cp "out;lib/mysql-connector-j-26.10.0.jar" src.GUI.KatalogBacaanThread
    ```
 
 ---
